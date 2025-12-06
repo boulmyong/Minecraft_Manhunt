@@ -1,0 +1,42 @@
+# Minecraft Manhunt - 설정 파일
+# 마인크래프트 멘헌트 플러그인 설정
+
+game:
+  # 게임 지속 시간 (분)
+  duration: 30
+  
+  # Hunter 기본 목숨 수
+  hunter_default_lives: 3
+  
+  # Runner 기본 목숨 수
+  runner_default_lives: 1
+  
+  # 월드보더 설정
+  world_border:
+    enabled: true
+    size: 1000
+    center_x: 0
+    center_z: 0
+
+chat:
+  # Deceased 팀 채팅 활성화
+  deceased_chat_enabled: true
+  
+  # 팀 채팅 활성화
+  team_chat_enabled: true
+
+features:
+  # 게임 시간 표시
+  show_game_timer: true
+  
+  # 참가자 목록 표시
+  show_player_list: true
+  
+  # 게임 통계 표시
+  show_statistics: true
+  
+  # 경고 알림 활성화
+  show_warnings: true
+
+# 플레이어별 저장 데이터
+players: {}

@@ -1,0 +1,67 @@
+name: Minecraft Manhunt
+version: 1.1.0
+main: com.example.manhunt.ManhuntPlugin
+description: A manhunt game mode plugin for Minecraft
+authors: [YourName]
+website: https://example.com
+
+commands:
+  manhunt:
+    description: Main manhunt command
+    usage: /manhunt <command>
+
+permissions:
+  manhunt.*:
+    description: All manhunt permissions
+    default: false
+    children:
+      manhunt.admin: true
+      manhunt.play: true
+      
+  manhunt.admin:
+    description: Administrator permissions
+    default: op
+    children:
+      manhunt.admin.menu: true
+      manhunt.admin.control: true
+      manhunt.admin.manage: true
+      
+  manhunt.admin.menu:
+    description: Access to admin management menu
+    default: op
+    
+  manhunt.admin.control:
+    description: Control game (start/stop/pause/resume)
+    default: op
+    
+  manhunt.admin.manage:
+    description: Manage players (team change/kick)
+    default: op
+    
+  manhunt.play:
+    description: Permission to play manhunt
+    default: true
+    children:
+      manhunt.play.join: true
+      manhunt.play.leave: true
+      manhunt.play.menu: true
+      
+  manhunt.play.join:
+    description: Join game
+    default: true
+    
+  manhunt.play.leave:
+    description: Leave game
+    default: true
+    
+  manhunt.play.menu:
+    description: Access player menu
+    default: true
+    
+  manhunt.config:
+    description: Manage configuration
+    default: op
+    children:
+      manhunt.config.get: true
+      manhunt.config.set: true
+      manhunt.config.reload: true
